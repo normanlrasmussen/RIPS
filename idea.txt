@@ -4,4 +4,44 @@ Goal make a system that has a
         Do a really good job of cache optimization
     2) A SQL backend
         Preferably set up your own SQL server so that way you can practice
-    3) An optimization 
+    3) An optimization idea
+        Whether that be MILP, Convex, or a CP-SAT model. Something that will use optimization in a cool way
+    4) Numerical Displays and Analysis
+        Showcase that you can display data
+        That should be general information but also forecasts
+
+Prompt:
+    Consider the system above. I want to go into operations research. I am studying applied math 
+    and like doing stuff from game-theory, reinforcement learning, deeep learning, optimization. 
+    I need a project that will allow me to do the stuff above. I don't know what situation you 
+    think that I should try to model but please try to give me a good idea.
+
+Idea 1: Shipping tool
+
+General Idea:
+    You work for a shipping company that receives packages that need to be shipped to certain locations. 
+    You can package orgins, desitnations, shipping times, shipping costs, drivers, trucks, and you need
+    to be able to come up with routes that will accomplish this.
+    Your tool should have a view to view unassigned packages, assigned packages, shipped packages, shipping succcess/failure
+    A tool to manually put in more shipping data.
+    A tool where you can choose routes and expierment
+    A way to export niceley a given shipping route.
+    This should all save to an SQL database
+    An optimization tool that solves these shipping problems would be amazing
+        It should try to find the best path for shippings. (Just assume there is a volume limit and that they are really good at packing haha)
+        Maybe try to account for risks and disruptions. 
+    Add a place to do analysis of drivers, route success percents
+    Allow a place to see how much you ship for certain customers
+
+Future:
+    Could add a way to expirment with adding more trucks or drivers, and what would make it possible
+        Think of it like renting out to another company, or an on call drivers
+        Even a way to consider hiriing more drivers or trucks
+    Add a way to expierment with adding more ADV, and seeing how much the system could handle
+        You can probably create a max volume for display
+
+Random Things:
+    ChatGPT will need to generate, truck prices, mile prices, trucker people costs, load and unload costs, 
+    package level data, customer names, routes with miles and time, a random data generator that is realistic 
+    enough haha. 
+    This could be really cool and look good on your resume. I imagine it would take 20ish hours to get a minimal viable product. 
