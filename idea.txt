@@ -1,0 +1,7 @@
+
+Goal make a system that has a 
+    1) Frontend - Use Streamlit package
+        Do a really good job of cache optimization
+    2) A SQL backend
+        Preferably set up your own SQL server so that way you can practice
+    3) An optimization 
