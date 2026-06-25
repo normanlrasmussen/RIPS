@@ -1,0 +1,35 @@
+Idea 2 (Hospital Room Scheledier):
+
+General Idea:
+    You run an ER with limited rooms and limited doctor. Not only do you want a 
+    a way to assign people to rooms, and doctors, but you want to get an idea of
+    capacity at any given momemnt, and a given wait time. Also, if given a line of patients
+    You need to address them by priority, and try to chose the most effective 
+    choice of rooms as to maximize doctor use and through put
+
+Needed:
+    A generate list of the amount of rooms
+    A list of number of machines 
+    A list of possible emergenecies
+    A list of which doctors cover certain emergenecies
+    Historical data of doctor preformance on certain situations
+
+Tool:
+    A view of all the rooms and their status
+        Includes; Patient, Doctor, start time, expected end time, and confidence (Good guess based on Historical data, or randomly generate doctors guess with a fixed variance)
+    A dash board to manage the line
+        Shows patinet, emergence, wait since time, priority, likely service time
+    A scheduler
+        Allows for playing around with different situations and an optimizer to find the best ordering
+    A somulation button
+        Maybe it increments time in 15 minutes (or next event that needs a choice) and updates status
+    A historical data 
+        Can view what happened throughout the day 
+    In depth doctor analysis
+        In depth look into how a doctor perfromns
+    Play around 
+        Allows to add more rooms/doctors 
+
+Business Rules:
+    Each person has a general screening of fixed time with fixed variance 
+    
